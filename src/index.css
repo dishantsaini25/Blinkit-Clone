@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+
+.slick-track {
+  display: flex !important;
+  justify-content: flex-start !important;
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+.slick-slide {
+  height: auto;
+  display: flex !important;
+  justify-content: flex-start !important;
+}
+.slick-slide > div {
+  display: flex;
+  justify-content: flex-start;
+}
+.slick-prev,
+.slick-next {
+  font-size: 0;
+}
+.slick-prev::before,
+.slick-next::before {
+  display: none;
+}
+.slick-arrow.slick-disabled {
+  display: none !important;
+}
+.hide-scrollbar {
+  scrollbar-width: none;
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
